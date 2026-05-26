@@ -1,0 +1,30 @@
+{
+  "isPanelOpen": true,
+  "isPanelBiasaOpen": true,
+  "paymentMethod": "pakasir",
+  "integrations": {
+    "digitalOcean": {
+      "token": ""
+    },
+    "panel": {
+      "domain": "https://rasyaprivat.orang-gantengg.biz.id",
+      "apikey": ""
+    },
+    "panelbiasa": {
+      "domain": "https://domain-panel-biasa.com",
+      "apikey": "ptlc_apikey_panel_biasa_disini"
+    }
+  },
+  "scripts": [],
+  "users": {},
+  "autoBroadcast": {
+    "status": false,
+    "text": "",
+    "lastRun": null
+  },
+  "reseller": {
+    "adminPanel": {
+      "monthly": 35000
+    }
+  }
+}
